@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m304-smart-campus-model"
+version = "1.0.0"
+description = "One-minute thermal, daylight and electricity simulation for the M3-04 teaching-building case"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.3.5",
+    "Pillow==12.3.0",
+]
+
+[project.urls]
+Repository = "https://github.com/CCai186/m304-smart-campus-load-model"
+
+[tool.setuptools.packages.find]
+include = ["m304*"]

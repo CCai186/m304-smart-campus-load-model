@@ -1,0 +1,54 @@
+{
+  "run_id": "M3-04",
+  "weather": {
+    "outdoor_min_c": 25.55,
+    "outdoor_min_h": 8.0,
+    "outdoor_max_c": 35.3,
+    "outdoor_max_h": 16.0
+  },
+  "thermal": {
+    "indoor_min_c": 25.27,
+    "indoor_min_h": 19.0,
+    "indoor_max_c": 25.93,
+    "indoor_max_h": 13.02,
+    "indoor_range_c": 0.65,
+    "cooling_command_max_kw_th": 14.192,
+    "cooling_command_max_h": 15.92,
+    "cooling_energy_kwh_th": 121.44
+  },
+  "lighting": {
+    "daylight_peak_lux": 587.2,
+    "daylight_peak_h": 12.28,
+    "afternoon_cloud_min_lux": 273.6,
+    "afternoon_cloud_min_h": 14.3,
+    "led_max_lux_08_18": 274.9,
+    "led_min_lux_08_18": 0.0,
+    "total_light_peak_lux_08_18": 587.2
+  },
+  "loads": {
+    "iot_peak_kw": 159.73,
+    "iot_peak_h": 14.4,
+    "manual_peak_kw": 202.0,
+    "manual_peak_h": 15.5,
+    "peak_reduction_kw": 42.27,
+    "peak_reduction_pct": 20.93,
+    "iot_energy_kwh": 2010.5,
+    "manual_energy_kwh": 2759.4,
+    "energy_saving_kwh": 749.0,
+    "energy_saving_pct": 27.14,
+    "iot_hourly_avg_peak_kw": 157.62,
+    "iot_hourly_avg_peak_h": 14,
+    "manual_hourly_avg_peak_kw": 201.77,
+    "manual_hourly_avg_peak_h": 15,
+    "iot_night_power_kw": 40.0,
+    "manual_night_power_kw": 40.0,
+    "iot_hvac_energy_kwh": 401.3,
+    "iot_lighting_energy_kwh": 73.7,
+    "iot_plug_energy_kwh": 479.5,
+    "iot_other_energy_kwh": 1055.9,
+    "manual_hvac_energy_kwh": 696.0,
+    "manual_lighting_energy_kwh": 528.0,
+    "manual_plug_energy_kwh": 479.5,
+    "manual_other_energy_kwh": 1055.9
+  }
+}

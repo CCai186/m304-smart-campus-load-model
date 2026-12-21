@@ -1,0 +1,117 @@
+{
+  "thermal_plant": {
+    "C": 12.0,
+    "UA": 0.85,
+    "solar_peak_kw": 5.0,
+    "base_gain_kw": 0.8,
+    "occupied_gain_kw": 1.2,
+    "setpoint_c": 25.0,
+    "Kp": 8.0,
+    "Ki": 1.5,
+    "Kd": 0.8,
+    "initial_c": 25.6,
+    "output_min_kw": -8.0,
+    "output_max_kw": 30.0,
+    "solar_exponent": 1.1
+  },
+  "constants": {
+    "outdoor_mean_c": 28.8,
+    "outdoor_amplitude_c": 6.5,
+    "outdoor_peak_time_h": 16.0,
+    "clear_daylight_peak_lux": 590.0,
+    "sunrise_h": 5.5,
+    "sunset_h": 19.5,
+    "daylight_shape_exponent": 1.4,
+    "cloud_center_h": 14.25,
+    "cloud_sigma_h": 0.62,
+    "cloud_attenuation": 0.48,
+    "light_target_lux": 400.0,
+    "other_base_kw": 40.0,
+    "other_variable_kw": 10.0,
+    "plug_peak_kw": 50.0,
+    "light_rated_kw": 44.0,
+    "n_equivalent_zones": 16,
+    "cop_intercept": 5.0,
+    "cop_temp_coefficient": 0.055,
+    "manual_hvac_kw": 58.0,
+    "manual_on_h": 7.0,
+    "manual_full_h": 7.5,
+    "manual_off_start_h": 19.0,
+    "manual_off_h": 19.5,
+    "dt_min": 1.0,
+    "occupancy_anchors": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        6.5,
+        0.0
+      ],
+      [
+        7.0,
+        0.08
+      ],
+      [
+        7.5,
+        0.3
+      ],
+      [
+        8.0,
+        0.72
+      ],
+      [
+        9.0,
+        0.92
+      ],
+      [
+        11.5,
+        0.97
+      ],
+      [
+        12.0,
+        0.68
+      ],
+      [
+        13.0,
+        0.72
+      ],
+      [
+        14.0,
+        0.93
+      ],
+      [
+        15.5,
+        1.0
+      ],
+      [
+        17.0,
+        0.9
+      ],
+      [
+        18.0,
+        0.62
+      ],
+      [
+        18.5,
+        0.22
+      ],
+      [
+        19.0,
+        0.08
+      ],
+      [
+        21.0,
+        0.02
+      ],
+      [
+        22.0,
+        0.0
+      ],
+      [
+        24.0,
+        0.0
+      ]
+    ]
+  }
+}
