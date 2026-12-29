@@ -25,7 +25,7 @@ class ModelRegressionTests(unittest.TestCase):
         self.assertAlmostEqual(t["indoor_max_h"], 13.02, places=2)
         self.assertAlmostEqual(t["indoor_range_c"], 0.65, places=2)
         self.assertGreater(min(self.thermal["indoor_c"]), 24.0)
-        self.assertLess(max(self.thermal["indoor_c"]), 26.0)
+        self.assertLess(max(self.thermal["indoor_c"]), 28.0)
 
     def test_daylight_and_led_regression(self):
         l = self.m["lighting"]

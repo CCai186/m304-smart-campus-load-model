@@ -155,9 +155,10 @@ def render_temperature(path: Path):
     def Y(v):
         return B - (v - ymin) / (ymax - ymin) * (B - T)
 
-    # Comfort band: a very light rose field, enough to read as a band but not shout.
-    c.rect(L, Y(26), R, Y(24), fill=ROSE_FILL)
-    c.line([(L, Y(26)), (R, Y(26))], ROSE_EDGE, width_pt=0.65)
+    # Summer comfort evaluation band 24-28 C (GB 50736-2012 grades I-II);
+    # a very light rose field, enough to read as a band but not shout.
+    c.rect(L, Y(28), R, Y(24), fill=ROSE_FILL)
+    c.line([(L, Y(28)), (R, Y(28))], ROSE_EDGE, width_pt=0.65)
     c.line([(L, Y(24)), (R, Y(24))], ROSE_EDGE, width_pt=0.65)
     for v in (22, 26, 30, 34):
         c.line([(L, Y(v)), (R, Y(v))], GRID, width_pt=0.72)
@@ -175,6 +176,8 @@ def render_temperature(path: Path):
     ft = afont("regular", 10.6)
     for v in (22, 26, 30, 34):
         c.text(L - 18, Y(v), str(v), ft, TICK, anchor="rm")
+    for v in (24, 28):
+        c.text(L - 18, Y(v), str(v), ft, GRAY, anchor="rm")
     for h in range(8, 19):
         c.text(X(h), B + 18, f"{h:02d}", ft, TICK, anchor="ma")
 

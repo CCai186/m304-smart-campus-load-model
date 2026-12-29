@@ -132,7 +132,7 @@ To redraw only the figures, call `charts.render_all()` from Python. The renderer
 | `outputs/full_day_1min.csv` | 1,441 rows × 18 columns. Outdoor state, daylight, LED command, occupancy, both demand totals, each demand component, COP and avoided demand |
 | `outputs/hourly_summary.csv` | 24 rows. Clock-hour mean power, energy and readings at each hour |
 | `outputs/teaching_window_1min.csv` | 601 rows for 08:00–18:00: outdoor/indoor temperature, PID command, daylight, LED and total illuminance |
-| `outputs/figures/temperature_and_light.png` | Temperature panel: outdoor (dashed orange) and indoor (solid blue) with 24–26 °C comfort band |
+| `outputs/figures/temperature_and_light.png` | Temperature panel: outdoor (dashed orange) and indoor (solid blue) with 24–28 °C comfort band |
 | `outputs/figures/daylight_and_led.png` | Daylight and controlled total illuminance; green fill is LED supplement |
 | `outputs/figures/building_demand.png` | Manual and IoT total demand for 24 hours, with peak and noon-trough markers |
 
